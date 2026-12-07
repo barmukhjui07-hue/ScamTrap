@@ -192,7 +192,7 @@ export async function analyzeSmsMessage(
 ): Promise<AnalyzeMessageResponse> {
   const text = request.message.trim();
 
-  const response = await fetch('http://127.0.0.1:8000/analyse-message', {
+  const response = await fetch('https://scamtrap-1.onrender.com/analyse-message', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -322,7 +322,7 @@ const dadiExplanation =
  * Simulated Demo URL Inspector (clearly labeled as Demo Result).
  */
 export async function analyzeUrl(request: AnalyzeUrlRequest): Promise<AnalyzeUrlResponse> {
-  const response = await fetch('http://127.0.0.1:8000/analyse-url', {
+  const response = await fetch('https://scamtrap-1.onrender.com/analyse-url', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
